@@ -1,0 +1,245 @@
+/* =========================================================
+   ADMIN RESPONSIVE
+   Adaptaciones del panel administrativo para tablet y celular.
+   ========================================================= */
+
+@media (max-width: 1050px) {
+    .admin-shell { grid-template-columns: 1fr; }
+    .admin-sidebar { position: relative; height: auto; }
+    .admin-content { min-height: auto; }
+    .admin-main { padding: 22px; }
+    .admin-heading-row,
+    .form-heading,
+    .admin-topbar {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+    .admin-heading-actions {
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .admin-search,
+    .admin-search-input { width: 100%; max-width: 100%; }
+    .form-grid { grid-template-columns: 1fr; }
+    .report-grid { grid-template-columns: repeat(2, minmax(220px, 1fr)); }
+}
+
+@media (max-width: 860px) {
+    .admin-shell { display: block; }
+    .admin-sidebar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        z-index: 1001;
+        width: min(300px, 86vw);
+        height: 100vh;
+        transform: translateX(-105%);
+        transition: transform .24s ease;
+        box-shadow: 20px 0 45px rgba(0, 0, 0, .20);
+    }
+    .admin-sidebar.admin-sidebar-open { transform: translateX(0); }
+    .admin-sidebar-backdrop {
+        position: fixed;
+        inset: 0;
+        z-index: 1000;
+        background: rgba(9, 30, 28, .55);
+    }
+    .admin-sidebar-backdrop.active { display: block; }
+    .admin-menu-toggle { display: inline-flex; flex: 0 0 auto; }
+    .admin-topbar {
+        min-height: 58px;
+        padding: 10px 16px;
+        flex-direction: row;
+        align-items: center;
+    }
+    .admin-topbar h1 { font-size: 1.35rem; }
+    .admin-user-pill { min-height: 40px; padding: 0 12px; font-size: .86rem; }
+    .admin-main { padding: 18px; }
+    .view-panel,
+    .form-panel,
+    .reports-panel { padding: 20px 16px; }
+}
+
+@media (max-width: 680px) {
+    .report-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 520px) {
+    .admin-topbar { gap: 10px; }
+    .admin-user-pill span:last-child { display: none; }
+    .admin-heading-row,
+    .form-heading { gap: 12px; }
+    .view-heading-title h2,
+    .form-heading-title h2,
+    .view-heading h2,
+    .admin-page-title { font-size: 24px; }
+}
+
+@media (max-width: 700px) {
+    /* Ordena los botones de los catálogos en celular: buscador, imprimir y nuevo registro. */
+    .admin-heading-actions,
+    .admin-search-bar,
+    .admin-search-form {
+        width: 100%;
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 10px;
+        align-items: stretch;
+    }
+
+    .admin-search,
+    .admin-search-input,
+    .admin-heading-actions .btn-admin,
+    .admin-search-form .btn-admin,
+    .admin-heading-actions > a.btn-admin,
+    .form-actions .btn-admin,
+    .form-actions input.btn-admin {
+        width: 100%;
+        max-width: 100%;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .form-actions {
+        width: 100%;
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .action-group {
+        width: 100%;
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+
+    .action-group .btn-action {
+        width: 100%;
+    }
+}
+
+
+/* =========================================================
+   CORRECCIÓN RESPONSIVE DEL BUSCADOR
+   Mantiene el input y el botón Buscar en la misma línea.
+   ========================================================= */
+@media (max-width: 1050px) {
+    .admin-search-bar {
+        width: 100%;
+    }
+
+    .admin-search-form {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        gap: 10px;
+    }
+
+    .admin-search,
+    .admin-search-input {
+        width: auto;
+        max-width: none;
+        min-width: 0;
+        flex: 1 1 auto;
+    }
+
+    .admin-search-form button.btn-admin {
+        width: auto;
+        min-width: 108px;
+        flex: 0 0 auto;
+        white-space: nowrap;
+    }
+}
+
+@media (max-width: 700px) {
+    .admin-search-form {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        align-items: center;
+        gap: 8px;
+        flex-wrap: nowrap;
+    }
+
+    .admin-search-form .admin-search,
+    .admin-search-form .admin-search-input {
+        grid-column: 1;
+        grid-row: 1;
+        width: 100%;
+        min-width: 0;
+        max-width: none;
+    }
+
+    .admin-search-form button.btn-admin {
+        grid-column: 2;
+        grid-row: 1;
+        width: auto;
+        min-width: 92px;
+        padding-left: 12px;
+        padding-right: 12px;
+        white-space: nowrap;
+    }
+
+    .admin-search-form a.btn-admin-light {
+        grid-column: 1 / -1;
+        width: 100%;
+        justify-content: center;
+    }
+
+    .admin-heading-actions > a.btn-admin {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+
+/* =========================================================
+   BUSCADORES SIEMPRE EN UNA SOLA LÍNEA
+   El input y el botón Buscar permanecen juntos en todos los tamaños.
+   ========================================================= */
+.admin-search-form {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+}
+
+.admin-search-form .admin-search,
+.admin-search-form .admin-search-input {
+    grid-column: 1;
+    grid-row: 1;
+    width: 100%;
+    min-width: 0;
+    max-width: none;
+}
+
+.admin-search-form button.btn-admin {
+    grid-column: 2;
+    grid-row: 1;
+    width: auto;
+    min-width: 108px;
+    white-space: nowrap;
+}
+
+.admin-search-form a.btn-admin-light {
+    grid-column: 1 / -1;
+    width: 100%;
+    justify-content: center;
+}
+
+@media (max-width: 420px) {
+    .admin-search-form {
+        gap: 6px;
+    }
+
+    .admin-search-form button.btn-admin {
+        min-width: 78px;
+        padding-left: 10px;
+        padding-right: 10px;
+        font-size: 14px;
+    }
+}

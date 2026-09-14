@@ -1,0 +1,19 @@
+/* Tablas: diseño limpio solicitado */
+.admin-table-wrap{border:1px solid #E2E8F0;border-radius:14px;background:#fff;box-shadow:0 8px 24px rgba(15,23,42,.05)}
+.admin-table{min-width:900px}
+.admin-table thead{background:#F1F5F9;border-bottom:2px solid #3B82F6}
+.admin-table th{padding:13px 16px;color:#334155;font-size:12px;text-transform:uppercase;letter-spacing:.035em;font-weight:800}
+.admin-table td{padding:14px 16px;color:#0F172A;border-bottom:1px solid #E2E8F0;font-size:13px}
+.admin-table tbody tr:hover{background:#F8FAFC}
+.table-id{color:#1D4ED8;font-weight:800}
+.table-secondary{display:block;margin-top:4px;color:#64748B;font-size:11px}
+.role-pill,.workflow-pill{display:inline-flex;align-items:center;border-radius:999px;padding:6px 10px;background:#EFF6FF;color:#1D4ED8;border:1px solid #BFDBFE;font-size:12px;font-weight:700}
+.status-pill{min-height:30px;padding:0 10px;font-size:12px}
+.status-pill.pendiente{background:#FFF7ED;color:#B45309;border:1px solid #FED7AA}
+.status-pill.pendiente span{background:#F59E0B}
+.rating-stars{color:#D97706;font-weight:800}
+.inline-admin-form{display:flex;gap:8px;align-items:center}.admin-select.compact{min-width:130px;padding:8px 10px}
+.toolbar-row{display:flex;justify-content:space-between;gap:12px;margin:0 0 18px}.admin-search-form{display:flex;gap:8px;align-items:center}
+.admin-search-box{position:relative;min-width:320px}.admin-search-box .ui-icon{position:absolute;left:12px;top:50%;transform:translateY(-50%);color:#64748B}
+.admin-search-box .admin-input{padding-left:38px}
+@media(max-width:760px){.toolbar-row,.admin-search-form{display:grid;width:100%}.admin-search-box{min-width:0;width:100%}}

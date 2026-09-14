@@ -1,0 +1,262 @@
+/* =========================================================
+   DETALLE DE COMENTARIOS
+   Comentarios por ruta o terminal con estilo tipo publicación.
+   ========================================================= */
+
+.detalle-comentario-main {
+    padding: 42px 18px 70px;
+    background: var(--rutea-fondo);
+}
+
+.detalle-comentario-layout {
+    width: min(1160px, 100%);
+    margin: 0 auto;
+}
+
+.detalle-comentario-post,
+.facebook-comments-feed {
+    background: #ffffff;
+    border: 1px solid var(--rutea-borde);
+    border-radius: 24px;
+    box-shadow: 0 18px 42px rgba(25, 63, 60, 0.08);
+    overflow: hidden;
+}
+
+.detalle-comentario-hero {
+    background: var(--rutea-oscuro);
+    color: #ffffff;
+    padding: 34px 38px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 28px;
+}
+
+.comentario-context-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 14px;
+    margin-bottom: 18px;
+    border-radius: 999px;
+    background: rgba(72, 180, 170, 0.28);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    color: #ffffff;
+    font-weight: 400;
+    font-size: 14px;
+}
+
+.detalle-comentario-hero h1 {
+    margin: 0 0 10px;
+    color: #ffffff;
+    font-size: clamp(30px, 5vw, 48px);
+    line-height: 1.05;
+    font-weight: 500;
+    letter-spacing: -0.3px;
+}
+
+.detalle-comentario-hero p {
+    margin: 0;
+    max-width: 780px;
+    color: rgba(255, 255, 255, 0.92);
+    font-size: 16px;
+    line-height: 1.7;
+    font-weight: 400;
+}
+
+.detalle-comentario-counter {
+    flex: 0 0 auto;
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    min-height: 50px;
+    padding: 0 18px;
+    border-radius: 999px;
+    background: rgba(72, 180, 170, 0.28);
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    color: #ffffff;
+    font-weight: 400;
+    white-space: nowrap;
+}
+
+.detalle-comentario-counter strong { font-size: 20px; font-weight: 500; }
+
+.comentario-success {
+    width: calc(100% - 56px);
+    box-sizing: border-box;
+    margin: 24px auto 0;
+    padding: 14px 18px;
+    border-radius: 16px;
+    background: #e7fbf2;
+    border: 1px solid #93dcb8;
+    color: #0b7241;
+    font-weight: 500;
+}
+
+.facebook-comment-form {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    margin: 28px;
+    padding: 22px;
+    border-radius: 22px;
+    background: #f8fdfc;
+    border: 1px solid var(--rutea-borde);
+}
+
+.facebook-comment-avatar {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--rutea-principal);
+    color: #ffffff;
+    box-shadow: 0 10px 20px rgba(72, 180, 170, 0.28);
+}
+
+.facebook-comment-fields { flex: 1 1 auto; min-width: 0; }
+
+.facebook-comment-fields input,
+.facebook-comment-fields textarea {
+    width: 100%;
+    box-sizing: border-box;
+    display: block;
+    border: 1px solid rgba(49, 122, 115, 0.24);
+    background: #ffffff;
+    border-radius: 18px;
+    color: var(--rutea-oscuro);
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.5;
+    outline: none;
+    padding: 14px 16px;
+    margin: 0 0 12px;
+}
+
+.facebook-comment-fields textarea { min-height: 118px; resize: vertical; }
+
+.facebook-comment-fields input:focus,
+.facebook-comment-fields textarea:focus {
+    border-color: var(--rutea-principal);
+    box-shadow: 0 0 0 4px rgba(72, 180, 170, 0.14);
+}
+
+.facebook-comment-actions {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.btn-comment-primary,
+.btn-comment-secondary {
+    min-height: 46px;
+    padding: 0 20px;
+    border-radius: 999px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: transform .18s ease, box-shadow .18s ease, background .18s ease;
+}
+
+.btn-comment-primary {
+    border: 0;
+    background: var(--rutea-principal);
+    color: #ffffff;
+    box-shadow: 0 12px 22px rgba(72, 180, 170, 0.28);
+}
+
+.btn-comment-secondary {
+    background: #effaf9;
+    color: var(--rutea-oscuro);
+    border: 1px solid rgba(72, 180, 170, 0.30);
+}
+
+.btn-comment-primary:hover,
+.btn-comment-secondary:hover { transform: translateY(-2px); }
+
+.facebook-comments-feed {
+    margin-top: 28px;
+    padding: 30px;
+}
+
+.facebook-comments-title {
+    padding-bottom: 16px;
+    margin-bottom: 22px;
+    border-bottom: 1px solid rgba(72, 180, 170, 0.22);
+}
+
+.facebook-comments-title h2 {
+    margin: 0;
+    color: var(--rutea-oscuro);
+    font-size: clamp(24px, 3vw, 32px);
+    font-weight: 500;
+}
+
+.facebook-comment-card { margin: 0 0 16px; }
+
+.facebook-comment-bubble {
+    width: 100%;
+    box-sizing: border-box;
+    border: 1px solid rgba(72, 180, 170, 0.30);
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 18px 20px;
+    color: var(--rutea-oscuro);
+    box-shadow: none;
+}
+
+.facebook-comment-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 10px;
+}
+
+.facebook-comment-meta h3 {
+    margin: 0;
+    color: var(--rutea-oscuro);
+    font-size: 15px;
+    font-weight: 400;
+}
+
+.facebook-comment-meta span {
+    display: inline-flex;
+    align-items: center;
+    min-height: 28px;
+    border-radius: 999px;
+    color: #5c7d79;
+    font-size: 12px;
+    font-weight: 400;
+    white-space: nowrap;
+}
+
+.facebook-comment-bubble p {
+    margin: 0;
+    color: #234644;
+    font-size: 15px;
+    line-height: 1.7;
+    font-weight: 400;
+}
+
+.facebook-empty-comments {
+    text-align: center;
+    padding: 34px 18px;
+    border-radius: 18px;
+    background: #f8fdfc;
+    border: 1px dashed rgba(72, 180, 170, 0.45);
+}
+
+.facebook-empty-comments .ui-icon { color: var(--rutea-principal); font-size: 28px; }
+.facebook-empty-comments h3 { margin: 14px 0 8px; color: var(--rutea-oscuro); font-size: 22px; font-weight: 500; }
+.facebook-empty-comments p { margin: 0; color: #5c7d79; line-height: 1.6; }

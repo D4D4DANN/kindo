@@ -1,0 +1,103 @@
+/* =========================================================
+   BOTONES
+   Un único sistema para páginas públicas y formularios.
+   Objetivo táctil mínimo: 48 px.
+   ========================================================= */
+
+.btn,
+.btn-rutea,
+.btn-primary,
+.btn-secondary,
+.btn-accent,
+.btn-danger {
+    min-height: 48px;
+    padding: 0 20px;
+    border: 1px solid transparent;
+    border-radius: var(--so-radius-md);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-family: var(--so-font);
+    font-size: .94rem;
+    font-weight: 700;
+    line-height: 1;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background .18s ease, border-color .18s ease, color .18s ease, box-shadow .18s ease, transform .18s ease;
+}
+
+.btn:hover,
+.btn-rutea:hover,
+.btn-primary:hover,
+.btn-secondary:hover,
+.btn-accent:hover,
+.btn-danger:hover {
+    transform: translateY(-1px);
+}
+
+.btn:active,
+.btn-rutea:active,
+.btn-primary:active,
+.btn-secondary:active,
+.btn-accent:active,
+.btn-danger:active {
+    transform: translateY(0);
+}
+
+.btn:focus-visible,
+.btn-rutea:focus-visible,
+.btn-primary:focus-visible,
+.btn-secondary:focus-visible,
+.btn-accent:focus-visible,
+.btn-danger:focus-visible {
+    box-shadow: var(--so-focus);
+}
+
+.btn-primary,
+.btn-rutea {
+    background: var(--so-primary);
+    border-color: var(--so-primary);
+    color: #fff;
+}
+
+.btn-primary:hover,
+.btn-rutea:hover {
+    background: var(--so-primary-hover);
+    border-color: var(--so-primary-hover);
+}
+
+.btn-secondary {
+    background: #fff;
+    border-color: #BFDBFE;
+    color: var(--so-primary);
+}
+
+.btn-secondary:hover {
+    background: var(--so-surface-soft);
+    border-color: #93C5FD;
+}
+
+.btn-accent {
+    background: var(--so-accent);
+    border-color: var(--so-accent);
+    color: #fff;
+}
+
+.btn-accent:hover { background: #059669; border-color: #059669; }
+
+.btn-danger {
+    background: var(--so-danger);
+    border-color: var(--so-danger);
+    color: #fff;
+}
+
+.btn .ui-icon,
+.btn-rutea .ui-icon { flex: 0 0 auto; }
+
+.button-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+}

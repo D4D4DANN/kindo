@@ -1,0 +1,96 @@
+/* =========================================================
+   LOGIN Y REGISTRO
+   ========================================================= */
+
+.login-page,
+.register-page { min-height: 100vh; background: linear-gradient(135deg, #EFF6FF, #F8FAFC); }
+
+.login-section {
+    min-height: calc(100vh - 78px);
+    padding: 52px 20px;
+    display: grid;
+    place-items: center;
+}
+
+.login-card {
+    width: min(460px, 100%);
+    padding: 32px;
+    border: 1px solid var(--so-border);
+    border-radius: var(--so-radius-xl);
+    background: #fff;
+    box-shadow: var(--so-shadow-lg);
+}
+
+.register-card { width: min(760px, 100%); }
+.login-brand { display: flex; justify-content: center; margin-bottom: 18px; }
+.login-brand img { width: min(280px, 82%); height: auto; }
+.login-card h2 { margin: 0 0 8px; text-align: center; font-size: 1.8rem; }
+.login-description { margin-bottom: 24px; text-align: center; }
+
+.login-group { display: grid; gap: 8px; margin-bottom: 18px; }
+.login-group label,
+.form-public label { color: var(--so-text); font-size: .88rem; font-weight: 700; }
+
+.login-group input,
+.form-public input,
+.form-public select,
+.form-public textarea {
+    width: 100%;
+    min-height: 50px;
+    padding: 0 14px;
+    border: 1px solid var(--so-border-strong);
+    border-radius: var(--so-radius-md);
+    background: #fff;
+    color: var(--so-text);
+}
+.form-public textarea { min-height: 110px; padding-top: 12px; }
+.login-group input:focus,
+.form-public input:focus,
+.form-public select:focus,
+.form-public textarea:focus {
+    outline: none;
+    border-color: var(--so-secondary);
+    box-shadow: var(--so-focus);
+}
+
+.login-actions,
+.form-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: 22px;
+}
+.login-actions .btn,
+.login-actions .btn-rutea,
+.form-actions .btn { width: 100%; }
+
+.login-error,
+.form-notice,
+.form-success {
+    margin-bottom: 18px;
+    padding: 13px 15px;
+    border-radius: var(--so-radius-md);
+    font-size: .9rem;
+    font-weight: 600;
+}
+.login-error,
+.form-notice { background: var(--so-danger-bg); color: #B91C1C; border: 1px solid #FECACA; }
+.form-success { background: var(--so-success-bg); color: #047857; border: 1px solid #A7F3D0; }
+
+.form-public { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.form-public > label { display: grid; gap: 7px; }
+.form-public > .provider-register-fields,
+.form-public > .form-actions,
+.form-public > button,
+.form-public > a { grid-column: 1 / -1; }
+.provider-register-fields {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    padding: 18px;
+    border: 1px solid #DBEAFE;
+    border-radius: var(--so-radius-lg);
+    background: #F8FAFC;
+}
+.provider-register-fields[hidden] { display: none; }
+.provider-register-fields label { display: grid; gap: 7px; }

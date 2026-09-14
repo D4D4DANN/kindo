@@ -1,0 +1,51 @@
+@layer admin {
+
+/* =========================================================
+   ALERTAS DE LOS CRUD ADMINISTRATIVOS
+   Caja de confirmación mostrada arriba de las tablas.
+   ========================================================= */
+
+.admin-crud-alert {
+    width: 100%;
+    min-height: 54px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 0 0 16px;
+    padding: 14px 18px;
+    border: 1px solid #aee0db;
+    border-bottom: 3px solid #48b4aa;
+    border-radius: 12px;
+    background: #eefafa;
+    color: #193f3c;
+    box-shadow: 0 8px 20px rgba(25, 63, 60, .06);
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.4;
+    opacity: 1;
+    transform: translateY(0);
+    transition: opacity .22s ease, transform .22s ease;
+}
+
+.admin-crud-alert::before {
+    content: "✓";
+    width: 26px;
+    height: 26px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 26px;
+    border-radius: 999px;
+    background: #48b4aa;
+    color: #ffffff;
+    font-size: 16px;
+    line-height: 1;
+}
+
+.admin-crud-alert.is-hiding {
+    opacity: 0;
+    transform: translateY(-6px);
+}
+
+}

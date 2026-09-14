@@ -1,0 +1,96 @@
+/* =========================================================
+   MENÚ PÚBLICO
+   Navegación consistente, activa y accesible.
+   ========================================================= */
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(255,255,255,.97);
+    border-bottom: 1px solid var(--so-border);
+    box-shadow: 0 2px 12px rgba(15,23,42,.05);
+    backdrop-filter: blur(12px);
+}
+
+.navbar .container {
+    min-height: 78px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.navbar-brand {
+    display: inline-flex;
+    align-items: center;
+    flex: 0 0 auto;
+    min-height: 48px;
+}
+
+.navbar-brand img {
+    width: 176px;
+    max-height: 50px;
+    object-fit: contain;
+    object-position: left center;
+}
+
+.nav-toggle {
+    display: none;
+    width: 48px;
+    height: 48px;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--so-border);
+    border-radius: var(--so-radius-md);
+    background: #fff;
+    color: var(--so-text);
+    cursor: pointer;
+}
+
+.nav-links,
+.navbar-menu {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 6px;
+    margin-left: auto;
+}
+
+.nav-link {
+    position: relative;
+    min-height: 48px;
+    padding: 0 14px;
+    border-radius: 10px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #334155;
+    font-size: .92rem;
+    font-weight: 600;
+    transition: color .18s ease, background .18s ease;
+}
+
+.nav-link:hover {
+    color: var(--so-primary);
+    background: var(--so-surface-soft);
+}
+
+.nav-link.active {
+    color: var(--so-primary);
+    background: #EAF2FF;
+    font-weight: 700;
+}
+
+.nav-link.active::after {
+    content: "";
+    position: absolute;
+    left: 14px;
+    right: 14px;
+    bottom: 5px;
+    height: 3px;
+    border-radius: 999px;
+    background: var(--so-secondary);
+}
+
+.nav-login-btn { margin-left: 8px; }

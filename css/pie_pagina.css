@@ -1,0 +1,18 @@
+/* =========================================================
+   PIE DE PÁGINA
+   ========================================================= */
+
+.footer {
+    margin-top: 40px;
+    padding: 42px 0 20px;
+    background: #0B235A;
+    color: #CBD5E1;
+}
+.footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 38px; }
+.footer h3, .footer h4 { margin-top: 0; color: #fff; }
+.footer p, .footer a { color: #CBD5E1; }
+.footer a { display: inline-flex; min-height: 36px; align-items: center; }
+.footer a:hover { color: #fff; }
+.footer-logo-box { width: fit-content; max-width: 250px; padding: 8px 12px; border-radius: 14px; background: #fff; }
+.footer-logo { width: 210px; height: auto; }
+.footer-bottom { margin-top: 28px; padding-top: 18px; border-top: 1px solid rgba(255,255,255,.14); font-size: .82rem; color: #94A3B8; }

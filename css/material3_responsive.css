@@ -1,0 +1,256 @@
+@layer layouts {
+
+/* =========================================================
+   Kindo · MATERIAL 3 RESPONSIVE
+   Ventanas M3: compacta < 600px, media 600–839px y
+   expandida >= 840px. Los componentes internos usan
+   container queries cuando dependen del espacio disponible.
+   ========================================================= */
+
+.section > .container,
+.admin-main,
+.login-card {
+    container-type: inline-size;
+}
+
+.service-grid,
+.provider-grid {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+}
+
+/* Restaura la navegación expandida que el CSS heredado colapsaba a 1024px. */
+@media (width >= 840px) {
+    .nav-toggle {
+        display: none;
+    }
+
+    .nav-links,
+    .navbar-menu {
+        position: static;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 6px;
+        margin-left: auto;
+        padding: 0;
+        border: 0;
+        border-radius: 0;
+        background: transparent;
+        box-shadow: none;
+    }
+}
+
+/* Ventana media: tablet y ventanas divididas. */
+@media (600px <= width < 840px) {
+    .container {
+        width: min(100% - 48px, 768px);
+    }
+
+    .service-grid,
+    .provider-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .admin-main {
+        padding: 24px 24px 96px;
+    }
+}
+
+/* Navegación compacta compartida por teléfono y tablet estrecha. */
+@media (width < 840px) {
+    .navbar .container {
+        min-height: 64px;
+    }
+
+    .nav-toggle {
+        display: inline-flex;
+        margin-left: auto;
+    }
+
+    .nav-links,
+    .navbar-menu {
+        position: absolute;
+        z-index: 62;
+        top: 64px;
+        left: 16px;
+        right: 16px;
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 4px;
+        margin: 0;
+        padding: 12px;
+        border: 1px solid var(--md-sys-color-outline-variant);
+        border-radius: 0 0 var(--md-sys-shape-corner-large) var(--md-sys-shape-corner-large);
+        background: var(--md-sys-color-surface-container-high);
+        box-shadow: var(--md-sys-elevation-level3);
+    }
+
+    .nav-links.nav-open,
+    .navbar-menu.nav-open,
+    .nav-links.show,
+    .navbar-menu.show {
+        display: flex;
+    }
+
+    .nav-link,
+    .nav-login-btn,
+    .nav-links .btn,
+    .navbar-menu .btn {
+        width: 100%;
+        justify-content: flex-start;
+    }
+
+    .nav-backdrop:not([hidden]) {
+        position: fixed;
+        z-index: 49;
+        inset: 64px 0 0;
+        display: block;
+        background: var(--md-sys-color-scrim);
+        opacity: .32;
+    }
+
+    body.nav-menu-open {
+        overflow: hidden;
+    }
+
+    .admin-main {
+        padding-bottom: 96px;
+    }
+
+    .md-fab {
+        right: 18px;
+        bottom: 18px;
+    }
+
+    .client-panel .md-fab {
+        display: none;
+    }
+}
+
+/* Ventana compacta: contenido prioritario, una sola columna. */
+@media (width < 600px) {
+    .container {
+        width: min(100% - 32px, 568px);
+    }
+
+    .navbar-brand img {
+        width: 122px;
+        height: auto;
+        max-height: none;
+    }
+
+    .service-grid,
+    .provider-grid,
+    .cards,
+    .form-grid,
+    .contact-grid,
+    .steps,
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Evita que las categorías conviertan la portada en una lista excesiva. */
+    .category-grid {
+        grid-template-columns: none;
+        grid-auto-flow: column;
+        grid-auto-columns: minmax(148px, 46vw);
+        gap: 12px;
+        margin-inline: -16px;
+        padding: 2px 16px 12px;
+        overflow-x: auto;
+        overscroll-behavior-inline: contain;
+        scroll-snap-type: inline proximity;
+        scrollbar-width: thin;
+    }
+
+    .category-card {
+        min-height: 108px;
+        padding: 14px 10px;
+        scroll-snap-align: start;
+    }
+
+    .category-card h3 {
+        max-width: 100%;
+        font-size: .86rem;
+        line-height: 1.25;
+        overflow-wrap: anywhere;
+    }
+
+    .category-icon {
+        width: 44px;
+        height: 44px;
+        margin-bottom: 8px;
+    }
+
+    .button-row,
+    .form-actions,
+    .admin-heading-actions,
+    .action-group {
+        align-items: stretch;
+    }
+
+    .button-row > *,
+    .form-actions > .btn,
+    .form-actions > .btn-rutea,
+    .form-actions > .btn-admin {
+        width: 100%;
+    }
+
+    .login-section {
+        padding: 24px 16px;
+    }
+
+    .login-card,
+    .register-card {
+        padding: 24px 20px;
+    }
+
+    .register-card .login-brand img {
+        width: min(180px, 56vw);
+    }
+
+    .admin-main {
+        padding: 20px 16px 88px;
+    }
+
+    .admin-topbar h1 {
+        font-size: var(--md-sys-typescale-title-large-size);
+    }
+
+    .admin-table-wrap {
+        border-radius: var(--md-sys-shape-corner-medium);
+    }
+
+    .md-fab--extended {
+        min-width: 56px;
+        width: 56px;
+        padding: 0;
+    }
+
+    .md-fab--extended .md-fab-label {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip: rect(0 0 0 0);
+        white-space: nowrap;
+    }
+}
+
+/* Los formularios se adaptan al contenedor, no solo al viewport. */
+@container (width < 560px) {
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-actions {
+        align-items: stretch;
+    }
+
+    .form-actions > * {
+        width: 100%;
+    }
+}
+
+}

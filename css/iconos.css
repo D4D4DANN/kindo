@@ -1,0 +1,54 @@
+@layer reset, base, legacy, tokens, components, layouts, admin, utilities;
+
+@layer base {
+/* Iconos SVG locales de Servicios Ocosingo. No dependen de APIs ni CDN. */
+.ui-icon{
+  --icon-size:18px;width:var(--icon-size);height:var(--icon-size);display:inline-block;flex:0 0 auto;
+  background:currentColor;-webkit-mask:var(--icon) center/contain no-repeat;mask:var(--icon) center/contain no-repeat
+}
+.ui-icon-lg{--icon-size:28px}.ui-icon-xl{--icon-size:38px}
+.ui-icon-home{--icon:url("../assets/img/icons/home.svg")}
+.ui-icon-services{--icon:url("../assets/img/icons/services.svg")}
+.ui-icon-providers{--icon:url("../assets/img/icons/providers.svg")}
+.ui-icon-category{--icon:url("../assets/img/icons/category.svg")}
+.ui-icon-request{--icon:url("../assets/img/icons/request.svg")}
+.ui-icon-quote{--icon:url("../assets/img/icons/quote.svg")}
+.ui-icon-orders{--icon:url("../assets/img/icons/orders.svg")}
+.ui-icon-reviews{--icon:url("../assets/img/icons/reviews.svg")}
+.ui-icon-users{--icon:url("../assets/img/icons/users.svg")}
+.ui-icon-user{--icon:url("../assets/img/icons/user.svg")}
+.ui-icon-profile{--icon:url("../assets/img/icons/profile.svg")}
+.ui-icon-logout{--icon:url("../assets/img/icons/logout.svg")}
+.ui-icon-globe{--icon:url("../assets/img/icons/globe.svg")}
+.ui-icon-search{--icon:url("../assets/img/icons/search.svg")}
+.ui-icon-plus{--icon:url("../assets/img/icons/plus.svg")}
+.ui-icon-edit{--icon:url("../assets/img/icons/edit.svg")}
+.ui-icon-trash{--icon:url("../assets/img/icons/trash.svg")}
+.ui-icon-file{--icon:url("../assets/img/icons/file.svg")}
+.ui-icon-download{--icon:url("../assets/img/icons/download.svg")}
+.ui-icon-menu{--icon:url("../assets/img/icons/menu.svg")}
+.ui-icon-lock{--icon:url("../assets/img/icons/lock.svg")}
+.ui-icon-arrow-left{--icon:url("../assets/img/icons/arrow-left.svg")}
+.ui-icon-arrow-right{--icon:url("../assets/img/icons/arrow-right.svg")}
+.ui-icon-check{--icon:url("../assets/img/icons/check.svg")}
+.ui-icon-x{--icon:url("../assets/img/icons/x.svg")}
+.ui-icon-phone{--icon:url("../assets/img/icons/phone.svg")}
+.ui-icon-pin{--icon:url("../assets/img/icons/pin.svg")}
+.ui-icon-mail{--icon:url("../assets/img/icons/mail.svg")}
+.ui-icon-clock{--icon:url("../assets/img/icons/clock.svg")}
+.ui-icon-heart{--icon:url("../assets/img/icons/heart.svg")}
+.ui-icon-star{--icon:url("../assets/img/icons/star.svg")}
+.ui-icon-electric{--icon:url("../assets/img/icons/electric.svg")}
+.ui-icon-plumbing{--icon:url("../assets/img/icons/plumbing.svg")}
+.ui-icon-carpentry{--icon:url("../assets/img/icons/carpentry.svg")}
+.ui-icon-construction{--icon:url("../assets/img/icons/construction.svg")}
+.ui-icon-paint{--icon:url("../assets/img/icons/paint.svg")}
+.ui-icon-technology{--icon:url("../assets/img/icons/technology.svg")}
+.ui-icon-bus{--icon:url("../assets/img/icons/services.svg")}
+.ui-icon-route{--icon:url("../assets/img/icons/services.svg")}
+.ui-icon-terminal{--icon:url("../assets/img/icons/providers.svg")}
+.ui-icon-comment{--icon:url("../assets/img/icons/comment.svg")}
+.ui-icon-save{--icon:url("../assets/img/icons/check.svg")}
+.ui-icon-eye{--icon:url("../assets/img/icons/eye.svg")}
+.ui-icon-send{--icon:url("../assets/img/icons/send.svg")}
+}

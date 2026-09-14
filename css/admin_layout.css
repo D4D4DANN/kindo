@@ -1,0 +1,126 @@
+/* =========================================================
+   ADMIN LAYOUT
+   Barra superior, paneles principales y encabezados de vistas.
+   ========================================================= */
+
+.admin-topbar {
+    min-height: 64px;
+    padding: 12px 22px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    background: #ffffff;
+    border-bottom: 1px solid rgba(72, 180, 170, 0.24);
+    box-shadow: 0 4px 18px rgba(25,63,60,.05);
+}
+
+.admin-topbar h1 {
+    margin: 0;
+    color: var(--rutea-dark);
+    font-size: 1.75rem;
+    font-weight: 600;
+}
+
+.admin-user-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 44px;
+    padding: 0 18px;
+    border-radius: 999px;
+    border: 1px solid var(--rutea-border);
+    background: #eefafa;
+    color: var(--rutea-secondary);
+    font-weight: 600;
+}
+
+.view-panel,
+.form-panel,
+.admin-table-wrap {
+    background: #ffffff;
+    border: 1px solid rgba(72, 180, 170, 0.35);
+    border-radius: 12px;
+    box-shadow: 0 12px 30px rgba(25, 63, 60, 0.06);
+}
+
+.view-panel,
+.form-panel {
+    border-top: 5px solid var(--rutea-primary);
+    padding: 26px 30px;
+}
+
+.view-heading { margin-bottom: 22px; }
+
+.admin-heading-row,
+.form-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    padding-bottom: 20px;
+    margin-bottom: 26px;
+    border-bottom: 1px solid var(--rutea-border);
+}
+
+.view-heading-title,
+.form-heading-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.view-heading-title h2,
+.form-heading-title h2,
+.view-heading h2,
+.form-heading h2,
+.form-title {
+    margin: 0;
+    color: var(--rutea-dark);
+    font-size: clamp(24px, 2.5vw, 30px);
+    font-weight: 600;
+    letter-spacing: -0.25px;
+}
+
+.form-heading p,
+.view-heading p {
+    margin: 8px 0 0;
+    color: var(--rutea-muted);
+    font-weight: 400;
+}
+
+.heading-icon {
+    display: inline-grid;
+    place-items: center;
+    color: var(--rutea-primary);
+}
+
+.admin-heading-actions {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-left: auto;
+}
+
+.summary-box {
+    width: fit-content;
+    min-height: 62px;
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    margin: 0 0 24px;
+    padding: 0 18px;
+    border: 1px solid var(--rutea-border);
+    border-radius: 8px;
+    background: #f8ffff;
+    color: var(--rutea-text);
+}
+
+.summary-box span {
+    width: 10px;
+    height: 36px;
+    border-radius: 999px;
+    background: var(--rutea-primary);
+}
+
+.summary-box strong { font-weight: 600; }

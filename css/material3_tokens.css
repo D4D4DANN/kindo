@@ -1,0 +1,219 @@
+@layer tokens {
+
+/* =========================================================
+   SERVICIOS OCOSINGO · MATERIAL 3 TOKENS
+   Capa visual únicamente. No modifica la lógica PHP/Rutea.
+   ========================================================= */
+
+:root {
+    /* ---------- Color roles (Material 3) ---------- */
+    --md-sys-color-primary: #1E40AF;
+    --md-sys-color-on-primary: #FFFFFF;
+    --md-sys-color-primary-container: #DBEAFE;
+    --md-sys-color-on-primary-container: #172554;
+
+    --md-ref-palette-brand-secondary: #465D91;
+    --md-sys-color-secondary: #465D91;
+    --md-sys-color-on-secondary: #FFFFFF;
+    --md-sys-color-secondary-container: #D9E2FF;
+    --md-sys-color-on-secondary-container: #001A41;
+
+    --md-ref-palette-brand-tertiary: #10B981;
+    --md-sys-color-tertiary: #047857;
+    --md-sys-color-on-tertiary: #FFFFFF;
+    --md-sys-color-tertiary-container: #D1FAE5;
+    --md-sys-color-on-tertiary-container: #064E3B;
+
+    --md-sys-color-error: #DC2626;
+    --md-sys-color-on-error: #FFFFFF;
+    --md-sys-color-error-container: #FEE2E2;
+    --md-sys-color-on-error-container: #7F1D1D;
+
+    --md-sys-color-background: #F8FAFC;
+    --md-sys-color-on-background: #0F172A;
+    --md-sys-color-surface: #FFFFFF;
+    --md-sys-color-on-surface: #0F172A;
+    --md-sys-color-surface-variant: #E2E8F0;
+    --md-sys-color-on-surface-variant: #475569;
+    --md-sys-color-outline: #64748B;
+    --md-sys-color-outline-variant: #CBD5E1;
+    --md-sys-color-surface-tint: #1E40AF;
+    --md-sys-color-inverse-surface: #1E293B;
+    --md-sys-color-inverse-on-surface: #F1F5F9;
+    --md-sys-color-inverse-primary: #B8C4FF;
+    --md-sys-color-scrim: rgba(15, 23, 42, .44);
+    --md-sys-color-focus-ring: #0B57D0;
+
+    --md-sys-color-surface-container-lowest: #FFFFFF;
+    --md-sys-color-surface-container-low: #F8FAFC;
+    --md-sys-color-surface-container: #F1F5F9;
+    --md-sys-color-surface-container-high: #E9EFF7;
+    --md-sys-color-surface-container-highest: #E2E8F0;
+
+    /* ---------- Typography ----------
+       Material permite personalizar la familia tipográfica.
+       El proyecto conserva Montserrat por decisión de identidad. */
+    --md-sys-typescale-font-family: "Montserrat", Arial, sans-serif;
+
+    --md-sys-typescale-display-large-size: clamp(3rem, 5vw, 3.5625rem);
+    --md-sys-typescale-display-large-line-height: 1.12;
+    --md-sys-typescale-display-large-weight: 700;
+    --md-sys-typescale-display-large-tracking: -.02em;
+    --md-sys-typescale-display-medium-size: clamp(2.5rem, 4.5vw, 2.8125rem);
+    --md-sys-typescale-display-medium-line-height: 1.16;
+    --md-sys-typescale-display-medium-weight: 700;
+    --md-sys-typescale-display-medium-tracking: -.015em;
+    --md-sys-typescale-display-small-size: clamp(2.25rem, 4vw, 2.75rem);
+    --md-sys-typescale-display-small-line-height: 1.2;
+    --md-sys-typescale-display-small-weight: 700;
+    --md-sys-typescale-display-small-tracking: 0;
+    --md-sys-typescale-headline-large-size: clamp(2rem, 3.4vw, 2.5rem);
+    --md-sys-typescale-headline-large-line-height: 1.25;
+    --md-sys-typescale-headline-large-weight: 600;
+    --md-sys-typescale-headline-large-tracking: 0;
+    --md-sys-typescale-headline-medium-size: clamp(1.75rem, 3vw, 2rem);
+    --md-sys-typescale-headline-medium-line-height: 1.285;
+    --md-sys-typescale-headline-medium-weight: 600;
+    --md-sys-typescale-headline-medium-tracking: 0;
+    --md-sys-typescale-headline-small-size: 1.5rem;
+    --md-sys-typescale-headline-small-line-height: 2rem;
+    --md-sys-typescale-headline-small-weight: 600;
+    --md-sys-typescale-headline-small-tracking: 0;
+    --md-sys-typescale-title-large-size: 1.375rem;
+    --md-sys-typescale-title-large-line-height: 1.75rem;
+    --md-sys-typescale-title-large-weight: 600;
+    --md-sys-typescale-title-large-tracking: 0;
+    --md-sys-typescale-title-medium-size: 1rem;
+    --md-sys-typescale-title-medium-line-height: 1.5rem;
+    --md-sys-typescale-title-medium-weight: 600;
+    --md-sys-typescale-title-medium-tracking: .009em;
+    --md-sys-typescale-title-small-size: .875rem;
+    --md-sys-typescale-title-small-line-height: 1.25rem;
+    --md-sys-typescale-title-small-weight: 600;
+    --md-sys-typescale-title-small-tracking: .007em;
+    --md-sys-typescale-body-large-size: 1rem;
+    --md-sys-typescale-body-large-line-height: 1.5rem;
+    --md-sys-typescale-body-large-weight: 400;
+    --md-sys-typescale-body-large-tracking: .031em;
+    --md-sys-typescale-body-medium-size: .875rem;
+    --md-sys-typescale-body-medium-line-height: 1.25rem;
+    --md-sys-typescale-body-medium-weight: 400;
+    --md-sys-typescale-body-medium-tracking: .018em;
+    --md-sys-typescale-body-small-size: .75rem;
+    --md-sys-typescale-body-small-line-height: 1rem;
+    --md-sys-typescale-body-small-weight: 400;
+    --md-sys-typescale-body-small-tracking: .033em;
+    --md-sys-typescale-label-large-size: .875rem;
+    --md-sys-typescale-label-large-line-height: 1.25rem;
+    --md-sys-typescale-label-large-weight: 600;
+    --md-sys-typescale-label-large-tracking: .007em;
+    --md-sys-typescale-label-medium-size: .75rem;
+    --md-sys-typescale-label-medium-line-height: 1rem;
+    --md-sys-typescale-label-medium-weight: 600;
+    --md-sys-typescale-label-medium-tracking: .04em;
+    --md-sys-typescale-label-small-size: .6875rem;
+    --md-sys-typescale-label-small-line-height: 1rem;
+    --md-sys-typescale-label-small-weight: 600;
+    --md-sys-typescale-label-small-tracking: .045em;
+
+    /* ---------- Shape ---------- */
+    --md-sys-shape-corner-none: 0;
+    --md-sys-shape-corner-extra-small: 4px;
+    --md-sys-shape-corner-small: 8px;
+    --md-sys-shape-corner-medium: 12px;
+    --md-sys-shape-corner-large: 16px;
+    --md-sys-shape-corner-extra-large: 28px;
+    --md-sys-shape-corner-full: 999px;
+
+    /* ---------- Elevation ---------- */
+    --md-sys-elevation-level0: none;
+    --md-sys-elevation-level1: 0 1px 2px rgba(15, 23, 42, .12), 0 1px 3px rgba(15, 23, 42, .08);
+    --md-sys-elevation-level2: 0 2px 6px rgba(15, 23, 42, .12), 0 2px 4px rgba(15, 23, 42, .08);
+    --md-sys-elevation-level3: 0 6px 12px rgba(15, 23, 42, .14), 0 2px 6px rgba(15, 23, 42, .10);
+    --md-sys-elevation-level4: 0 8px 20px rgba(15, 23, 42, .16), 0 4px 8px rgba(15, 23, 42, .10);
+    --md-sys-elevation-level5: 0 12px 28px rgba(15, 23, 42, .18), 0 5px 10px rgba(15, 23, 42, .12);
+
+    /* ---------- Spacing (base 4 px) ---------- */
+    --md-space-1: 4px;
+    --md-space-2: 8px;
+    --md-space-3: 12px;
+    --md-space-4: 16px;
+    --md-space-5: 20px;
+    --md-space-6: 24px;
+    --md-space-8: 32px;
+    --md-space-10: 40px;
+    --md-space-12: 48px;
+    --md-space-16: 64px;
+
+    /* ---------- State / motion ---------- */
+    --md-state-hover: .08;
+    --md-state-focus: .12;
+    --md-state-pressed: .12;
+    --md-motion-short: 160ms;
+    --md-motion-medium: 240ms;
+    --md-motion-long: 360ms;
+    --md-motion-easing-standard: cubic-bezier(.2, 0, 0, 1);
+    --md-motion-easing-emphasized: cubic-bezier(.2, 0, 0, 1);
+
+    /* Compatibilidad con clases existentes del proyecto */
+    --so-primary: var(--md-sys-color-primary);
+    --so-primary-hover: #193993;
+    --so-secondary: var(--md-ref-palette-brand-secondary);
+    --so-accent: var(--md-ref-palette-brand-tertiary);
+    --so-bg: var(--md-sys-color-background);
+    --so-surface: var(--md-sys-color-surface);
+    --so-surface-soft: var(--md-sys-color-primary-container);
+    --so-text: var(--md-sys-color-on-surface);
+    --so-text-muted: var(--md-sys-color-on-surface-variant);
+    --so-border: var(--md-sys-color-outline-variant);
+    --so-border-strong: var(--md-sys-color-outline);
+    --so-danger: var(--md-sys-color-error);
+    --so-font: var(--md-sys-typescale-font-family);
+    --so-radius-sm: var(--md-sys-shape-corner-small);
+    --so-radius-md: var(--md-sys-shape-corner-medium);
+    --so-radius-lg: var(--md-sys-shape-corner-large);
+    --so-radius-xl: var(--md-sys-shape-corner-extra-large);
+    --so-shadow-sm: var(--md-sys-elevation-level1);
+    --so-shadow-md: var(--md-sys-elevation-level2);
+    --so-shadow-lg: var(--md-sys-elevation-level4);
+    --so-focus: 0 0 0 3px var(--md-sys-color-focus-ring);
+}
+
+/* Tema oscuro opt-in. Se activa con <html data-theme="dark">. */
+:root[data-theme="dark"] {
+    color-scheme: dark;
+    --md-sys-color-primary: #B8C4FF;
+    --md-sys-color-on-primary: #002680;
+    --md-sys-color-primary-container: #173A9E;
+    --md-sys-color-on-primary-container: #DCE2FF;
+    --md-sys-color-secondary: #BAC6EA;
+    --md-sys-color-on-secondary: #24304D;
+    --md-sys-color-secondary-container: #3A4665;
+    --md-sys-color-on-secondary-container: #D9E2FF;
+    --md-sys-color-tertiary: #70DBB2;
+    --md-sys-color-on-tertiary: #003829;
+    --md-sys-color-tertiary-container: #00513E;
+    --md-sys-color-on-tertiary-container: #8EF8CD;
+    --md-sys-color-error: #FFB4AB;
+    --md-sys-color-on-error: #690005;
+    --md-sys-color-error-container: #93000A;
+    --md-sys-color-on-error-container: #FFDAD6;
+    --md-sys-color-background: #111318;
+    --md-sys-color-on-background: #E2E2E9;
+    --md-sys-color-surface: #111318;
+    --md-sys-color-on-surface: #E2E2E9;
+    --md-sys-color-surface-variant: #44464F;
+    --md-sys-color-on-surface-variant: #C5C6D0;
+    --md-sys-color-outline: #8F909A;
+    --md-sys-color-outline-variant: #44464F;
+    --md-sys-color-surface-container-lowest: #0C0E13;
+    --md-sys-color-surface-container-low: #191B20;
+    --md-sys-color-surface-container: #1D1F25;
+    --md-sys-color-surface-container-high: #282A30;
+    --md-sys-color-surface-container-highest: #33353B;
+    --md-sys-color-inverse-surface: #E2E2E9;
+    --md-sys-color-inverse-on-surface: #2F3036;
+    --md-sys-color-focus-ring: #DCE2FF;
+}
+
+}

@@ -1,0 +1,13 @@
+/* =========================================================
+   CONTACTO
+   ========================================================= */
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+.contact-card { padding: 26px; }
+.contact-card h2 { margin-top: 0; }
+.contact-card p { color: var(--so-text-muted); }
+.contact-card p .ui-icon { color: var(--so-primary); margin-right: 6px; }

@@ -1,0 +1,73 @@
+/* =========================================================
+   ADMIN MODAL DE CONFIRMACIÓN
+   Ventana para confirmar eliminaciones del sistema.
+   ========================================================= */
+
+.confirm-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: rgba(13, 25, 27, .58);
+}
+
+.confirm-overlay.active { display: flex; }
+
+.confirm-box {
+    width: min(430px, 100%);
+    background: #fff;
+    border-radius: 16px;
+    padding: 28px;
+    box-shadow: 0 24px 65px rgba(0,0,0,.22);
+    border: 1px solid rgba(188,228,224,.65);
+    animation: confirm-pop .24s ease;
+}
+
+@keyframes confirm-pop {
+    from { transform: translateY(10px) scale(.96); opacity: 0; }
+    to { transform: translateY(0) scale(1); opacity: 1; }
+}
+
+.confirm-icon {
+    width: 52px;
+    height: 52px;
+    margin-bottom: 16px;
+    display: grid;
+    place-items: center;
+    border-radius: 14px;
+    background: #fff1f1;
+    color: var(--rutea-danger);
+}
+
+.confirm-box h3 {
+    margin: 0 0 10px;
+    color: var(--rutea-text);
+    font-size: 1.35rem;
+}
+
+.confirm-box p {
+    margin: 0 0 24px;
+    color: var(--rutea-muted);
+}
+
+.confirm-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+}
+
+.confirm-cancel,
+.confirm-accept {
+    min-width: 110px;
+    min-height: 42px;
+    border: 0;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.confirm-cancel { background: #edf2f2; color: var(--rutea-dark); }
+.confirm-accept { background: var(--rutea-danger); color: #fff; }

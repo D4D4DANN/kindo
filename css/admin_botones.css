@@ -1,0 +1,98 @@
+/* =========================================================
+   ADMIN BOTONES
+   Botones de crear, editar, eliminar, buscar e imprimir reportes.
+   ========================================================= */
+
+.btn-admin.btn-admin-light {
+    background: #eefafa;
+    color: var(--rutea-secondary);
+    border: 1px solid var(--rutea-border);
+    box-shadow: none;
+}
+
+.btn-admin.btn-admin-light:hover {
+    background: #dff4f1;
+    color: var(--rutea-dark);
+}
+
+.btn-action,
+.btn-admin {
+    position: relative;
+    overflow: hidden;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 44px;
+    border: 0;
+    border-radius: 8px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform .22s ease, box-shadow .22s ease, background .22s ease;
+}
+
+.btn-admin {
+    padding: 0 20px;
+    background: #48b4aa;
+    box-shadow: 0 8px 18px rgba(72, 180, 170, .18);
+}
+
+.btn-admin:hover {
+    background: #317a73;
+    transform: translateY(-2px);
+    box-shadow: 0 12px 24px rgba(25, 63, 60, .14);
+}
+
+.btn-action {
+    min-height: 42px;
+    padding: 0 16px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.btn-action:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 24px rgba(25, 63, 60, .14);
+}
+
+.btn-edit {
+    background: #e8f7f5;
+    color: #317a73;
+    border: 1px solid rgba(72, 180, 170, .35);
+}
+
+.btn-edit:hover,
+.btn-edit:focus {
+    background: #317a73;
+    color: #ffffff;
+    border-color: #317a73;
+}
+
+.btn-delete {
+    background: #c92736;
+    color: #ffffff;
+    border: 1px solid #c92736;
+}
+
+.btn-delete:hover,
+.btn-delete:focus {
+    background: #a81f2b;
+    color: #ffffff;
+    border-color: #a81f2b;
+}
+
+.btn-admin-secondary { background: #5e6666; }
+.btn-action span,
+.btn-action .ui-icon,
+.btn-admin span,
+.btn-admin .ui-icon {
+    display: inline-flex;
+    align-items: center;
+    color: currentColor;
+    position: relative;
+    z-index: 1;
+}

@@ -1,0 +1,70 @@
+/* =========================================================
+   ADMIN BASE
+   Variables, fuente, fondo y estructura principal del panel.
+   ========================================================= */
+
+:root {
+    --rutea-bg: #f6fbfb;
+    --rutea-soft: #bce4e0;
+    --rutea-light: #81ccc6;
+    --rutea-primary: #48b4aa;
+    --rutea-secondary: #317a73;
+    --rutea-dark: #193f3c;
+    --rutea-text: #173b38;
+    --rutea-muted: #5d7471;
+    --rutea-border: #aee0db;
+    --rutea-danger: #c92736;
+    --rutea-danger-dark: #a81f2b;
+    --shadow-soft: 0 20px 45px rgba(25, 63, 60, .10);
+}
+
+* { box-sizing: border-box; }
+
+html,
+body.admin-body,
+.admin-body *,
+input,
+button,
+select,
+textarea {
+    font-family: "Montserrat", sans-serif;
+}
+
+body.admin-body {
+    min-height: 100vh;
+    margin: 0;
+    background: var(--rutea-bg);
+    color: var(--rutea-text);
+    font-weight: 400;
+}
+
+input, button, select, textarea { font: inherit; }
+
+.admin-shell {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 280px 1fr;
+}
+
+.admin-content {
+    min-width: 0;
+    background: var(--rutea-bg);
+}
+
+.admin-main {
+    min-height: calc(100vh - 64px);
+    padding: 38px 36px;
+    background: #f7fbfb;
+}
+
+.admin-page-title {
+    color: var(--rutea-dark);
+    font-size: clamp(24px, 2.6vw, 32px);
+    font-weight: 600;
+    letter-spacing: -0.25px;
+}
+
+.admin-muted,
+.admin-topbar-subtitle {
+    font-weight: 400;
+}

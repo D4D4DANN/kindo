@@ -1,0 +1,62 @@
+/* =========================================================
+   SERVICIOS OCOSINGO - VARIABLES Y TOKENS DE DISEÑO
+   Mantiene aliases --rutea-* para conservar compatibilidad
+   con la estructura y lógica visual heredada de Rutea.
+   ========================================================= */
+
+:root {
+    /* Identidad */
+    --so-primary: #1E40AF;
+    --so-primary-hover: #1E3A8A;
+    --so-secondary: #3B82F6;
+    --so-accent: #10B981;
+
+    /* Superficies */
+    --so-bg: #F8FAFC;
+    --so-surface: #FFFFFF;
+    --so-surface-soft: #EFF6FF;
+    --so-border: #E2E8F0;
+    --so-border-strong: #CBD5E1;
+
+    /* Texto */
+    --so-text: #0F172A;
+    --so-text-muted: #64748B;
+    --so-text-inverse: #FFFFFF;
+
+    /* Estados */
+    --so-success: #059669;
+    --so-success-bg: #ECFDF5;
+    --so-warning: #B45309;
+    --so-warning-bg: #FFFBEB;
+    --so-danger: #DC2626;
+    --so-danger-bg: #FEF2F2;
+
+    /* Layout */
+    --so-container: 1180px;
+    --so-radius-sm: 8px;
+    --so-radius-md: 12px;
+    --so-radius-lg: 18px;
+    --so-radius-xl: 24px;
+    --so-shadow-sm: 0 4px 14px rgba(15, 23, 42, 0.06);
+    --so-shadow-md: 0 14px 34px rgba(30, 64, 175, 0.10);
+    --so-shadow-lg: 0 24px 60px rgba(15, 23, 42, 0.14);
+    --so-focus: 0 0 0 4px rgba(59, 130, 246, 0.22);
+
+    /* Tipografía */
+    --so-font: "Montserrat", Arial, sans-serif;
+
+    /* Compatibilidad con la estructura heredada de Rutea */
+    --rutea-fondo: var(--so-bg);
+    --rutea-blanco: var(--so-surface);
+    --rutea-principal: var(--so-primary);
+    --rutea-secundario: var(--so-secondary);
+    --rutea-claro: #DBEAFE;
+    --rutea-suave: var(--so-surface-soft);
+    --rutea-oscuro: var(--so-text);
+    --rutea-texto: var(--so-text);
+    --rutea-texto-suave: var(--so-text-muted);
+    --rutea-borde: var(--so-border);
+    --rutea-sombra: var(--so-shadow-md);
+    --acento: var(--so-accent);
+    --peligro: var(--so-danger);
+}
